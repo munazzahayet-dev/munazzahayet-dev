@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Munazzah Ayet 👋
 
-<!--
-**munazzahayet-dev/munazzahayet-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Frontend Developer
 
-Here are some ideas to get you started:
+I'm passionate about building responsive and user-friendly web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning React and Tailwind CSS.
+
+💻 Building projects to improve my frontend development skills.
+
+🎯 My goal is to become a professional frontend developer.
+
+📫 Open to learning opportunities and collaboration.
+
+### Skills & Technologies
+
+- HTML
+- CSS
+- JavaScript
+- React
+- Tailwind CSS
+- Git & GitHub
+
+### My Projects
+
+- [Password Generator](https://github.com/munazzahayet-dev/password-generator)
+
